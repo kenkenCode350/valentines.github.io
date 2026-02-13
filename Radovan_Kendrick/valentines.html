@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="heart_bg" id="heart"></div>
+    
+    <div class="heart-counter" id="heartCounter">
+        <span class="counter-text">How much you love me:</span>
+        <span class="counter-number">0</span>
+    </div>
+    
+    <div class="panel">
+        <div class="valentines">
+            <div class="envelope"></div>
+            <div class="front"></div>
+            <div class="card">
+                <div class="letter">Happy<br>Valentine's<br>Day!<br>Tiffany<br>Danielle</div>
+            </div>
+        </div>
+        
+        <div class="continue-btn-container"></div>
+    </div>
+    
+    <div class="buttons">
+        <div class="button love-btn" id="giveLoveBtn">
+            <span class="button-icon">❤️</span>
+            <span class="button-text">Give Love</span>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+    <source src="bgmusic.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<!-- Speaker button -->
+<div class="speaker-btn" id="speakerBtn">
+    <span class="speaker-icon">🔊</span>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
